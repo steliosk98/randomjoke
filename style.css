@@ -1,0 +1,106 @@
+:root {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  }
+  
+  /* ---------- Base layout ---------- */
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #000;
+    color: rgba(255, 255, 255, 0.85);
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  
+  .wrap {
+    width: min(1100px, 100%);
+    display: grid;
+    gap: 22px;
+    text-align: center;
+    justify-items: center; /* centers children like the ha-ha button */
+  }
+  
+  /* ---------- Joke text ---------- */
+  
+  #joke-placeholder h1 {
+    margin: 0;
+    font-size: clamp(28px, 5vw, 80px);
+    line-height: 1.05;
+    color: #fff;
+  }
+  
+  /* ---------- Categories ---------- */
+  
+  .categories {
+    text-align: center;
+    transform: scale(0.8);
+  }
+  
+  .category-button {
+    padding: 18px 26px;
+    border-radius: 40px;
+    color: #fff;
+    text-transform: lowercase;
+    border: 1px solid #6f6f6f;
+    background: transparent;
+    cursor: pointer;
+    margin: 6px;
+  
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+  
+  @media (min-width: 768px) {
+    .category-button {
+      font-size: 17px;
+    }
+  }
+  
+  .category-button:hover {
+    background-color: #6f6f6f;
+    border-color: #6f6f6f;
+  }
+  
+  .category-button.selected {
+    background-color: #6f6f6f;
+  }
+  
+  /* ---------- Main action button (Ha-Ha) ---------- */
+  
+  #joke-generator {
+    padding: 15px 32px;            /* narrower */
+    min-width: 140px;              /* prevents tiny look */
+    border-radius: 999px;
+    border: 1px solid #e6e6e6;
+    background: transparent;
+    color: #e6e6e6;                /* light gray / almost white */
+  
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 13px;
+    font-weight: 600;
+  
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  #joke-generator:hover {
+    background: #e6e6e6;
+    color: #000;
+    transform: translateY(-1px);
+  }
+  
+  #joke-generator:active {
+    transform: translateY(0);
+  }
+  
+  #joke-generator:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
