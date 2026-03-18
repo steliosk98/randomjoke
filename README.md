@@ -3,7 +3,7 @@
 
 **[🌐 Live Website](https://steliosk98.github.io/randomjoke/)**
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-success?style=for-the-badge&logo=github)](https://steliosk98.github.io/unblockr/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-success?style=for-the-badge&logo=github)](https://steliosk98.github.io/randomjoke/)
 
 </div>
 A minimalist, static random joke generator built with vanilla HTML, CSS, and JavaScript and powered by the public JokeAPI.
